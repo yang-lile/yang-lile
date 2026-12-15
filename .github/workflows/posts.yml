@@ -1,0 +1,22 @@
+name: 更新最近文章
+on:
+  schedule:
+    - cron: "0 0 * * *" # 每天北京时间 8:00
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [scripts/update_posts.py, .github/workflows/posts.yml]
+permissions:
+  contents: write
+jobs:
+  posts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/update_posts.py
+      - run: |
+          git diff --quiet README.md && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "docs: 更新最近文章" README.md
+          git push

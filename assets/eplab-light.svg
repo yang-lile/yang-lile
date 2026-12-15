@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 150" role="img" aria-label="优雅实践实验室 eplab.top">
+<rect width="1200" height="150" rx="28" fill="#F3DBF3"/>
+<g font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif"><text x="72" y="70" font-size="34" font-weight="700" fill="#241727">优雅实践实验室</text>
+<text x="72" y="110" font-size="22" fill="#241727">Flutter 开发实践、代码规范与开源共建</text>
+<rect x="902" y="41" width="226" height="68" rx="34" fill="#9724B7"/>
+<text x="1015" y="84" font-size="26" font-weight="600" text-anchor="middle" fill="#FFFFFF">eplab.top →</text></g></svg>

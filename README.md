@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&height=220&fontSize=72&fontAlignY=36&descAlignY=58&descSize=22&text=lilua&desc=A%20developer%2C%20but%20make%20it%20Flutter&color=0:55006D,100:9724B7&fontColor=FED6FF">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&fontSize=72&fontAlignY=36&descAlignY=58&descSize=22&text=lilua&desc=A%20developer%2C%20but%20make%20it%20Flutter&color=0:9724B7,100:F4ADFF&fontColor=340044" width="100%" alt="lilua: a developer, but make it Flutter">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" width="100%" alt="lilua: a developer, but make it Flutter">
 </picture>
 
 <a href="https://eplab.top">
@@ -10,18 +10,18 @@
   </picture>
 </a>
 
-### Tech stack
+### Tech stack · 技术栈
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=flutter,dart,lua,go,c,cpp,bash,sqlite,docker,githubactions&theme=dark">
-  <img src="https://skillicons.dev/icons?i=flutter,dart,lua,go,c,cpp,bash,sqlite,docker,githubactions&theme=light" height="44" alt="Flutter, Dart, Lua, Go, C, C++, Bash, SQLite, Docker, GitHub Actions">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=flutter%2Cdart%2Clua%2Cgo%2Cc%2Ccpp%2Cbash%2Csqlite%2Cdocker%2Cgithubactions&theme=dark">
+  <img src="https://skillicons.dev/icons?i=flutter%2Cdart%2Clua%2Cgo%2Cc%2Ccpp%2Cbash%2Csqlite%2Cdocker%2Cgithubactions&theme=light" height="44" alt="Flutter, Dart, Lua, Go, C, C++, Bash, SQLite, Docker, GitHub Actions">
 </picture>
 
-- **Languages:** Dart, Lua / Teal, Go, C / C++, Shell
-- **Flutter:** Riverpod, Hooks, Freezed, code generation with build_runner, native code through FFI
-- **Backend & tooling:** SQLite, Docker, GitHub Actions
+- **Languages · 语言:** Dart, Lua / Teal, Go, C / C++, Shell
+- **Flutter · 框架:** Riverpod, Hooks, Freezed, code generation with build_runner, native code through FFI
+- **Backend & tooling · 后端与工具:** SQLite, Docker, GitHub Actions
 
-### Projects
+### Projects · 项目
 
 <a href="https://github.com/yang-lile/flutter_lua_bridge">
   <picture>
@@ -60,7 +60,7 @@
   </picture>
 </a>
 
-### Latest posts <sub>(in Chinese)</sub>
+### Latest posts · 最近文章
 
 <!-- POSTS:START -->
 <ul>
@@ -72,7 +72,7 @@
 </ul>
 <!-- POSTS:END -->
 
-### GitHub stats
+### GitHub stats · 数据
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=yang-lile&show_icons=true&hide_border=true&bg_color=1E1A1E&title_color=F4ADFF&text_color=E8E0E4&icon_color=F4ADFF&disable_animations=true">
@@ -83,7 +83,8 @@
   <img src="https://github-readme-stats.vercel.app/api/top-langs?username=yang-lile&layout=compact&langs_count=6&hide_border=true&bg_color=F3DBF3&title_color=9724B7&text_color=241727&icon_color=9724B7&disable_animations=true" height="170" alt="Most used languages">
 </picture>
 
-Also into Android tweaking (root, Xposed, custom ROMs), IoT and software engineering.
+Also into Android tweaking (root, Xposed, custom ROMs), IoT and software engineering.<br>
+<sub>平时还喜欢折腾：Android 优化、root、Xposed、ROM，物联互动，软件工程。</sub>
 
 <a href="https://space.bilibili.com/16668982"><img src="https://img.shields.io/badge/Bilibili-9724B7?style=flat-square&logo=bilibili&logoColor=white" alt="Bilibili"></a>
 <img src="https://komarev.com/ghpvc/?username=yang-lile&label=views&color=9724B7&style=flat-square" alt="Profile views">

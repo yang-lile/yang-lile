@@ -1,7 +1,7 @@
-name: 更新最近文章
+name: Update latest posts
 on:
   schedule:
-    - cron: "0 0 * * *" # 每天北京时间 8:00
+    - cron: "0 0 * * *" # daily
   workflow_dispatch:
   push:
     branches: [main]
@@ -18,5 +18,5 @@ jobs:
           git diff --quiet README.md && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "docs: 更新最近文章" README.md
+          git commit -m "docs: update latest posts" README.md
           git push

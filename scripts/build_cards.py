@@ -1,14 +1,23 @@
-"""Draw the README cards from the Material palette in material-theme/vibrant-2025/.
+"""Draw the README cards and recolor the README from one Material palette.
 
-Edit PROJECTS, then run: python3 scripts/build_cards.py
+    python3 scripts/build_cards.py                    redraw with the current palette
+    python3 scripts/build_cards.py "Vibrant 2025"     switch to a palette
+    python3 scripts/build_cards.py --random           switch to a random other palette
+
+Palettes live in material-theme/palettes.json; edit PROJECTS to change the cards.
 """
 import json
 import pathlib
+import random
+import re
+import sys
 from html import escape
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "assets"
-TOKENS = ROOT / "material-theme/vibrant-2025/tokens.json"
+README = ROOT / "README.md"
+PALETTES = ROOT / "material-theme/palettes.json"
+MARK = re.compile(r"<!-- palette: (.+?) -->")
 FONT = "system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif"
 
 # name: (two English lines, one Chinese line, tech stack)
@@ -111,8 +120,44 @@ def build(c):
     return cards
 
 
-if __name__ == "__main__":
-    tokens = json.loads(TOKENS.read_text(encoding="utf-8"))
+def recolor(text, name, palette):
+    """Point the stats cards and badges in the README at the palette."""
+
+    def stats(match):
+        c = palette["dark" if match[0].startswith("srcset") else "light"]
+        url = match[0]
+        for param, role in {
+            "bg_color": "surfaceContainer",
+            "title_color": "primary",
+            "text_color": "onSurface",
+            "icon_color": "tertiary",
+            "ring_color": "primary",
+        }.items():
+            url = re.sub(rf"(?<={param}=)\w{{6}}", c[role][1:], url)
+        return url
+
+    badge = palette["light"]["primary"][1:]
+    text = re.sub(r'(?:srcset|src)="https://github-readme-stats[^"]+"', stats, text)
+    text = re.sub(r"(?<=badge/Bilibili-)\w{6}", badge, text)
+    text = re.sub(r"(komarev\.com/ghpvc/[^\"]*?&color=)\w{6}", rf"\g<1>{badge}", text)
+    return MARK.sub(f"<!-- palette: {name} -->", text)
+
+
+def main():
+    palettes = json.loads(PALETTES.read_text(encoding="utf-8"))["palettes"]
+    text = README.read_text(encoding="utf-8")
+    current = MARK.search(text)[1]
+    name = sys.argv[1] if len(sys.argv) > 1 else current
+    if name == "--random":
+        name = random.choice([p for p in palettes if p != current])
+    if name not in palettes:
+        sys.exit(f"Unknown palette {name!r}; choose from: {', '.join(palettes)}")
     for mode in ("light", "dark"):
-        for stem, svg in build(tokens[mode]).items():
+        for stem, svg in build(palettes[name][mode]).items():
             (OUT / f"{stem}-{mode}.svg").write_text(svg, encoding="utf-8")
+    README.write_text(recolor(text, name, palettes[name]), encoding="utf-8")
+    print(name)
+
+
+if __name__ == "__main__":
+    main()

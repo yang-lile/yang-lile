@@ -1,3 +1,4 @@
+<!-- palette: Vibrant 2025 -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
   <img src="assets/banner-light.svg" width="100%" alt="lilua: a developer, but make it Flutter">

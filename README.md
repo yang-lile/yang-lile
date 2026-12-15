@@ -3,12 +3,10 @@
   <img src="assets/banner-light.svg" width="100%" alt="lilua: a developer, but make it Flutter">
 </picture>
 
-<a href="https://eplab.top">
-  <picture>
+<a href="https://eplab.top"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/eplab-dark.svg">
     <img src="assets/eplab-light.svg" width="100%" alt="Elegant Practice Laboratory, eplab.top: Flutter best practices, code conventions and open source">
-  </picture>
-</a>
+  </picture></a>
 
 ### Tech stack · 技术栈
 
@@ -23,42 +21,30 @@
 
 ### Projects · 项目
 
-<a href="https://github.com/yang-lile/flutter_lua_bridge">
-  <picture>
+<a href="https://github.com/yang-lile/flutter_lua_bridge"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/flutter_lua_bridge-dark.svg">
     <img src="assets/flutter_lua_bridge-light.svg" width="49%" alt="flutter_lua_bridge: Typed, synchronous Dart and Lua bridge for Flutter. Dart, Lua / Teal, C, FFI, build_runner">
-  </picture>
-</a>
-<a href="https://github.com/yang-lile/lua_studio">
-  <picture>
+  </picture></a>
+<a href="https://github.com/yang-lile/lua_studio"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/lua_studio-dark.svg">
     <img src="assets/lua_studio-light.svg" width="49%" alt="lua_studio: Write, run and package Lua apps on an Android phone. Flutter, Dart, Lua, Kotlin">
-  </picture>
-</a>
-<a href="https://github.com/yang-lile/memes_manager">
-  <picture>
+  </picture></a>
+<a href="https://github.com/yang-lile/memes_manager"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/memes_manager-dark.svg">
     <img src="assets/memes_manager-light.svg" width="49%" alt="memes_manager: Collect, organize and share memes. Flutter, Riverpod, Hooks, Freezed">
-  </picture>
-</a>
-<a href="https://github.com/yang-lile/flutter_assistant">
-  <picture>
+  </picture></a>
+<a href="https://github.com/yang-lile/flutter_assistant"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/flutter_assistant-dark.svg">
     <img src="assets/flutter_assistant-light.svg" width="49%" alt="flutter_assistant: A gallery for learning Flutter widgets and packages. Flutter, Dart, Material">
-  </picture>
-</a>
-<a href="https://github.com/yang-lile/see_it_later">
-  <picture>
+  </picture></a>
+<a href="https://github.com/yang-lile/see_it_later"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/see_it_later-dark.svg">
     <img src="assets/see_it_later-light.svg" width="49%" alt="see_it_later: Minimal self-hosted read-it-later service. Go, SQLite, JavaScript, Docker">
-  </picture>
-</a>
-<a href="https://github.com/yang-lile/riverpod">
-  <picture>
+  </picture></a>
+<a href="https://github.com/yang-lile/riverpod"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/riverpod-dark.svg">
     <img src="assets/riverpod-light.svg" width="49%" alt="riverpod: Simplified Chinese translation of the Riverpod documentation">
-  </picture>
-</a>
+  </picture></a>
 
 ### Latest posts · 最近文章
 

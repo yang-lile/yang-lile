@@ -1,0 +1,9 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "generate": "esbuild generate.js --bundle --platform=node --format=esm --outfile=node_modules/.cache/generate.mjs --log-level=warning && node node_modules/.cache/generate.mjs"
+  },
+  "dependencies": { "@material/material-color-utilities": "0.4.0" },
+  "devDependencies": { "esbuild": "0.25.5" }
+}

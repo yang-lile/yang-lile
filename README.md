@@ -40,16 +40,16 @@
 ### GitHub stats · 数据
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=yang-lile&show_icons=true&hide_border=true&bg_color=1E1A1E&title_color=F4ADFF&text_color=E8E0E4&icon_color=F4ADFF&disable_animations=true">
-  <img src="https://github-readme-stats.vercel.app/api?username=yang-lile&show_icons=true&hide_border=true&bg_color=F3DBF3&title_color=9724B7&text_color=241727&icon_color=9724B7&disable_animations=true" height="170" alt="GitHub stats">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=yang-lile&show_icons=true&hide_border=true&bg_color=2F0A2E&title_color=E889FF&text_color=FFDBF6&icon_color=FF8E7F&ring_color=E889FF&border_radius=24&disable_animations=true">
+  <img src="https://github-readme-stats.vercel.app/api?username=yang-lile&show_icons=true&hide_border=true&bg_color=FFDFF6&title_color=9223B1&text_color=442341&icon_color=A0392E&ring_color=9223B1&border_radius=24&disable_animations=true" height="170" alt="GitHub stats">
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs?username=yang-lile&layout=compact&langs_count=6&hide_border=true&bg_color=1E1A1E&title_color=F4ADFF&text_color=E8E0E4&icon_color=F4ADFF&disable_animations=true">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=yang-lile&layout=compact&langs_count=6&hide_border=true&bg_color=F3DBF3&title_color=9724B7&text_color=241727&icon_color=9724B7&disable_animations=true" height="170" alt="Most used languages">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs?username=yang-lile&layout=compact&langs_count=6&hide_border=true&bg_color=2F0A2E&title_color=E889FF&text_color=FFDBF6&icon_color=FF8E7F&ring_color=E889FF&border_radius=24&disable_animations=true">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=yang-lile&layout=compact&langs_count=6&hide_border=true&bg_color=FFDFF6&title_color=9223B1&text_color=442341&icon_color=A0392E&ring_color=9223B1&border_radius=24&disable_animations=true" height="170" alt="Most used languages">
 </picture>
 
 Also into Android tweaking (root, Xposed, custom ROMs), IoT and software engineering.<br>
 <sub>平时还喜欢折腾：Android 优化、root、Xposed、ROM，物联互动，软件工程。</sub>
 
-<a href="https://space.bilibili.com/16668982"><img src="https://img.shields.io/badge/Bilibili-9724B7?style=flat-square&logo=bilibili&logoColor=white" alt="Bilibili"></a>
-<img src="https://komarev.com/ghpvc/?username=yang-lile&label=views&color=9724B7&style=flat-square" alt="Profile views">
+<a href="https://space.bilibili.com/16668982"><img src="https://img.shields.io/badge/Bilibili-9223B1?style=flat-square&logo=bilibili&logoColor=white" alt="Bilibili"></a>
+<img src="https://komarev.com/ghpvc/?username=yang-lile&label=views&color=9223B1&style=flat-square" alt="Profile views">

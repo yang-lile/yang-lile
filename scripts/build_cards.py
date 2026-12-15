@@ -2,13 +2,11 @@
 
     python3 scripts/build_cards.py                    redraw with the current palette
     python3 scripts/build_cards.py "Vibrant 2025"     switch to a palette
-    python3 scripts/build_cards.py --random           switch to a random other palette
 
 Palettes live in material-theme/palettes.json; edit PROJECTS to change the cards.
 """
 import json
 import pathlib
-import random
 import re
 import sys
 from html import escape
@@ -100,12 +98,16 @@ def wave(levels, start, fill):
 
 
 def banner(c):
+    # A white wave would vanish into a light page.
+    front = c["onPrimaryContainer"]
+    if front == "#FFFFFF":
+        front = c["secondaryContainer"]
     return (
         '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="lilua: a developer, but make it Flutter">'
         f'<clipPath id="r"><rect width="1200" height="300" rx="64"/></clipPath><g clip-path="url(#r)">'
         f'<rect width="1200" height="300" fill="{c["primaryContainer"]}"/>'
         + wave(((250, 216, 252, 228), (228, 272, 240, 258), (258, 226, 234, 252)), 0, c["tertiaryContainer"])
-        + wave(((282, 240, 272, 288), (258, 300, 276, 250), (286, 262, 256, 280)), -10, c["onPrimaryContainer"])
+        + wave(((282, 240, 272, 288), (258, 300, 276, 250), (286, 262, 256, 280)), -10, front)
         + f'</g><g font-family="{FONT}" text-anchor="middle" fill="{c["onPrimaryContainer"]}">'
         '<text x="600" y="118" font-size="112" font-weight="900" letter-spacing="-3">lilua</text>'
         '<text x="600" y="166" font-size="32" font-weight="700">A developer, but make it Flutter</text>'
@@ -146,10 +148,7 @@ def recolor(text, name, palette):
 def main():
     palettes = json.loads(PALETTES.read_text(encoding="utf-8"))["palettes"]
     text = README.read_text(encoding="utf-8")
-    current = MARK.search(text)[1]
-    name = sys.argv[1] if len(sys.argv) > 1 else current
-    if name == "--random":
-        name = random.choice([p for p in palettes if p != current])
+    name = sys.argv[1] if len(sys.argv) > 1 else MARK.search(text)[1]
     if name not in palettes:
         sys.exit(f"Unknown palette {name!r}; choose from: {', '.join(palettes)}")
     for mode in ("light", "dark"):
